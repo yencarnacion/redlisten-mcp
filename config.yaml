@@ -1,0 +1,6 @@
+host: "0.0.0.0"
+port: 8089
+# One continuously polled feed uses at most 744 refreshes in a 31-day month
+# at this interval, assuming one running server, successful calls and no evictions.
+rss_cache_ttl: 1h
+rss_limit: 50
